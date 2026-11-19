@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Looser App - Library</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <span class="logo-icon">▶</span>
+            <span>Looser App</span>
+        </div>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                placeholder="Search"
+                id="searchInput"
+                autocomplete="off"
+            >
+
+            <button class="search-button">
+                🔍
+            </button>
+
+            <div class="search-suggestions"></div>
+
+        </div>
+
+        <button class="login-button">
+            Login
+        </button>
+
+    </header>
+
+
+    <!-- MAIN LIBRARY -->
+    <main class="library-page">
+
+        <div class="library-container">
+
+            <!-- PAGE TITLE -->
+            <div class="library-header">
+
+                <h1>
+                    Library
+                </h1>
+
+                <p>
+                    Your saved videos, history and liked videos.
+                </p>
+
+            </div>
+
+
+            <!-- WATCH HISTORY -->
+            <section class="library-section">
+
+                <div class="library-section-header">
+
+                    <h2>
+                        🕐 Watch History
+                    </h2>
+
+                    <a href="#" class="view-all">
+                        View All
+                    </a>
+
+                </div>
+
+                <div class="library-video-grid">
+
+                    <div
+                        class="library-video-card"
+                        data-title="Learn HTML From Zero"
+                        data-channel="Looser Academy"
+                        data-stats="120K views • 2 days ago"
+                        data-icon="L"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=301"
+                                alt="Learn HTML From Zero"
+                            >
+
+                            <span class="duration">
+                                10:25
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                Learn HTML From Zero
+                            </h3>
+
+                            <p>
+                                Looser Academy
+                            </p>
+
+                            <p>
+                                120K views • 2 days ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="library-video-card"
+                        data-title="JavaScript Beginner Tutorial"
+                        data-channel="Coding World"
+                        data-stats="85K views • 5 days ago"
+                        data-icon="C"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=302"
+                                alt="JavaScript Beginner Tutorial"
+                            >
+
+                            <span class="duration">
+                                8:40
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                JavaScript Beginner Tutorial
+                            </h3>
+
+                            <p>
+                                Coding World
+                            </p>
+
+                            <p>
+                                85K views • 5 days ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="library-video-card"
+                        data-title="How To Make A Website"
+                        data-channel="Web Development"
+                        data-stats="200K views • 1 week ago"
+                        data-icon="W"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=303"
+                                alt="How To Make A Website"
+                            >
+
+                            <span class="duration">
+                                15:20
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                How To Make A Website
+                            </h3>
+
+                            <p>
+                                Web Development
+                            </p>
+
+                            <p>
+                                200K views • 1 week ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SAVED VIDEOS -->
+            <section class="library-section">
+
+                <div class="library-section-header">
+
+                    <h2>
+                        💾 Saved Videos
+                    </h2>
+
+                    <a href="#" class="view-all">
+                        View All
+                    </a>
+
+                </div>
+
+                <div class="library-video-grid">
+
+                    <div
+                        class="library-video-card"
+                        data-title="CSS Complete Tutorial"
+                        data-channel="Tech World"
+                        data-stats="65K views • 3 days ago"
+                        data-icon="T"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=304"
+                                alt="CSS Complete Tutorial"
+                            >
+
+                            <span class="duration">
+                                6:32
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                CSS Complete Tutorial
+                            </h3>
+
+                            <p>
+                                Tech World
+                            </p>
+
+                            <p>
+                                65K views • 3 days ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="library-video-card"
+                        data-title="Python Programming Course"
+                        data-channel="Programming School"
+                        data-stats="310K views • 2 weeks ago"
+                        data-icon="P"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=305"
+                                alt="Python Programming Course"
+                            >
+
+                            <span class="duration">
+                                12:05
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                Python Programming Course
+                            </h3>
+
+                            <p>
+                                Programming School
+                            </p>
+
+                            <p>
+                                310K views • 2 weeks ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LIKED VIDEOS -->
+            <section class="library-section">
+
+                <div class="library-section-header">
+
+                    <h2>
+                        👍 Liked Videos
+                    </h2>
+
+                    <a href="#" class="view-all">
+                        View All
+                    </a>
+
+                </div>
+
+                <div class="library-video-grid">
+
+                    <div
+                        class="library-video-card"
+                        data-title="Web Development Roadmap"
+                        data-channel="Tech Academy"
+                        data-stats="150K views • 4 days ago"
+                        data-icon="T"
+                    >
+
+                        <div class="library-thumbnail">
+
+                            <img
+                                src="https://picsum.photos/500/280?random=306"
+                                alt="Web Development Roadmap"
+                            >
+
+                            <span class="duration">
+                                20:10
+                            </span>
+
+                        </div>
+
+                        <div class="library-video-info">
+
+                            <h3>
+                                Web Development Roadmap
+                            </h3>
+
+                            <p>
+                                Tech Academy
+                            </p>
+
+                            <p>
+                                150K views • 4 days ago
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PLAYLISTS -->
+            <section class="library-section playlists-section">
+
+                <div class="library-section-header">
+
+                    <h2>
+                        📋 Your Playlists
+                    </h2>
+
+                    <button
+                        class="create-playlist-button"
+                        id="createPlaylistButton"
+                    >
+                        + Create Playlist
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="playlist-grid"
+                    id="playlistGrid"
+                >
+
+                    <div class="playlist-card">
+
+                        <div class="playlist-icon">
+                            ▶
+                        </div>
+
+                        <div class="playlist-info">
+
+                            <h3>
+                                Watch Later
+                            </h3>
+
+                            <p>
+                                0 videos
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="playlist-card">
+
+                        <div class="playlist-icon">
+                            🎓
+                        </div>
+
+                        <div class="playlist-info">
+
+                            <h3>
+                                Learning
+                            </h3>
+
+                            <p>
+                                0 videos
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

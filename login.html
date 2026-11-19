@@ -1,0 +1,205 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Looser App - Login</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     LOGIN PAGE
+========================= -->
+
+<main class="login-page">
+
+
+    <!-- =========================
+         LOGIN BOX
+    ========================= -->
+
+    <div class="login-box">
+
+
+        <!-- LOOSER APP BRANDING -->
+
+        <div class="login-logo">
+
+            <span class="login-logo-icon">
+                ▶
+            </span>
+
+            <span>
+                Looser App
+            </span>
+
+        </div>
+
+
+
+        <!-- HEADING -->
+
+        <h1>
+            Welcome Back
+        </h1>
+
+
+        <p class="login-subtitle">
+            Login to your Looser App account
+        </p>
+
+
+
+        <!-- =========================
+             LOGIN FORM
+        ========================= -->
+
+        <form id="loginForm">
+
+
+            <!-- EMAIL / USERNAME -->
+
+            <div class="form-group">
+
+                <label for="loginEmail">
+                    Email or Username
+                </label>
+
+
+                <input
+                    type="text"
+                    id="loginEmail"
+                    name="loginEmail"
+                    placeholder="Enter your email or username"
+                    autocomplete="username"
+                    required
+                >
+
+            </div>
+
+
+
+            <!-- PASSWORD -->
+
+            <div class="form-group">
+
+                <label for="loginPassword">
+                    Password
+                </label>
+
+
+                <div class="password-container">
+
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        name="loginPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+
+                    <!-- SHOW / HIDE PASSWORD -->
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="show-password"
+                    >
+                        Show
+                    </button>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FORGOT PASSWORD -->
+
+            <div class="forgot-password">
+
+                <a href="#">
+                    Forgot Password?
+                </a>
+
+            </div>
+
+
+
+            <!-- LOGIN BUTTON -->
+
+            <button
+                type="submit"
+                class="login-submit-button"
+            >
+                Login
+            </button>
+
+
+
+            <!-- LOGIN MESSAGE -->
+
+            <p
+                id="loginMessage"
+                class="login-message"
+            ></p>
+
+
+        </form>
+
+
+
+        <!-- =========================
+             SIGN UP
+        ========================= -->
+
+        <div class="signup-section">
+
+            <span>
+                Don't have an account?
+            </span>
+
+
+            <a href="register.html">
+                Create Account / Sign Up
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+</main>
+
+
+
+<!-- =========================
+     JAVASCRIPT FILE
+========================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
+```

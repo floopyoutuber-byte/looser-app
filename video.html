@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Looser App - Watch Video</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ========================================
+     HEADER
+======================================== -->
+
+<header class="header">
+
+    <div class="logo">
+
+        <span class="logo-icon">▶</span>
+
+        <span>Looser App</span>
+
+    </div>
+
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            placeholder="Search"
+            id="searchInput"
+            autocomplete="off"
+        >
+
+        <button class="search-button">
+            🔍
+        </button>
+
+        <div class="search-suggestions"></div>
+
+    </div>
+
+
+    <button class="login-button">
+        Login
+    </button>
+
+</header>
+
+
+
+<!-- ========================================
+     WATCH PAGE
+======================================== -->
+
+<main class="watch-page">
+
+
+    <!-- VIDEO PLAYER -->
+
+    <div class="watch-player">
+
+        <video
+            id="videoPlayer"
+            controls
+        >
+
+            <source
+                id="videoSource"
+                src=""
+                type="video/mp4"
+            >
+
+            Your browser does not support
+            video playback.
+
+        </video>
+
+    </div>
+
+
+
+    <!-- VIDEO TITLE -->
+
+    <h1 id="watchTitle">
+        Video Title
+    </h1>
+
+
+
+    <!-- CHANNEL -->
+
+    <div class="watch-channel">
+
+        <div
+            class="channel-icon"
+            id="watchChannelIcon"
+        >
+            L
+        </div>
+
+
+        <div class="channel-details">
+
+            <h3 id="watchChannel">
+                Looser Academy
+            </h3>
+
+            <p id="watchSubscribers">
+                120K subscribers
+            </p>
+
+        </div>
+
+
+        <button
+            class="subscribe-button"
+            id="subscribeButton"
+        >
+            Subscribe
+        </button>
+
+    </div>
+
+
+
+    <!-- ========================================
+         VIDEO ACTIONS
+    ======================================== -->
+
+    <div class="watch-actions">
+
+        <button id="likeButton">
+            👍 Like
+            <span id="likeCount">0</span>
+        </button>
+
+
+        <button id="dislikeButton">
+            👎 Dislike
+            <span id="dislikeCount">0</span>
+        </button>
+
+
+        <button id="shareButton">
+            ↗ Share
+        </button>
+
+
+        <button id="saveButton">
+            💾 Save
+        </button>
+
+    </div>
+
+
+
+    <!-- ========================================
+         DESCRIPTION
+    ======================================== -->
+
+    <div class="watch-description">
+
+        <p id="watchStats">
+            120K views • 2 days ago
+        </p>
+
+
+        <p id="watchDescription">
+            Video description will appear here.
+        </p>
+
+    </div>
+
+
+
+    <!-- ========================================
+         COMMENTS
+    ======================================== -->
+
+    <section class="comments">
+
+        <h2>
+            Comments
+        </h2>
+
+
+        <div class="comment-input">
+
+            <input
+                type="text"
+                id="commentInput"
+                placeholder="Add a comment..."
+            >
+
+
+            <button id="commentButton">
+                Comment
+            </button>
+
+        </div>
+
+
+        <div id="commentsList"></div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         RELATED VIDEOS
+    ======================================== -->
+
+    <section class="related">
+
+        <h2>
+            Related Videos
+        </h2>
+
+
+        <div class="related-grid">
+
+
+            <!-- RELATED VIDEO 1 -->
+
+            <div
+                class="related-card"
+
+                data-title="Learn Web Development"
+
+                data-channel="Tech Academy"
+
+                data-stats="95K views • 3 days ago"
+
+                data-icon="T"
+            >
+
+                <img
+                    src="https://picsum.photos/400/225?random=20"
+                    alt="Related video"
+                >
+
+
+                <h3>
+                    Learn Web Development
+                </h3>
+
+
+                <p>
+                    Tech Academy
+                </p>
+
+            </div>
+
+
+
+            <!-- RELATED VIDEO 2 -->
+
+            <div
+                class="related-card"
+
+                data-title="JavaScript Tutorial"
+
+                data-channel="Coding World"
+
+                data-stats="150K views • 5 days ago"
+
+                data-icon="C"
+            >
+
+                <img
+                    src="https://picsum.photos/400/225?random=21"
+                    alt="Related video"
+                >
+
+
+                <h3>
+                    JavaScript Tutorial
+                </h3>
+
+
+                <p>
+                    Coding World
+                </p>
+
+            </div>
+
+
+
+            <!-- RELATED VIDEO 3 -->
+
+            <div
+                class="related-card"
+
+                data-title="Complete CSS Course"
+
+                data-channel="Tech World"
+
+                data-stats="80K views • 1 week ago"
+
+                data-icon="T"
+            >
+
+                <img
+                    src="https://picsum.photos/400/225?random=22"
+                    alt="Related video"
+                >
+
+
+                <h3>
+                    Complete CSS Course
+                </h3>
+
+
+                <p>
+                    Tech World
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- ========================================
+     JAVASCRIPT
+======================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

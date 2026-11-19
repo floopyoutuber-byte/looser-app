@@ -1,0 +1,492 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Looser App - Channel</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        <span class="logo-icon">▶</span>
+
+        <span>Looser App</span>
+
+    </div>
+
+
+
+    <!-- SEARCH -->
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            placeholder="Search"
+            id="searchInput"
+            autocomplete="off"
+        >
+
+        <button class="search-button">
+            🔍
+        </button>
+
+        <div class="search-suggestions"></div>
+
+    </div>
+
+
+
+    <!-- LOGIN -->
+
+    <button class="login-button">
+        Login
+    </button>
+
+
+</header>
+
+
+
+<!-- =========================
+     CHANNEL PAGE
+========================= -->
+
+<main class="channel-page">
+
+
+
+    <!-- =========================
+         CHANNEL BANNER
+    ========================= -->
+
+    <div class="channel-banner">
+
+        <img
+            src="https://picsum.photos/1200/250?random=100"
+            alt="Channel Banner"
+        >
+
+    </div>
+
+
+
+    <!-- =========================
+         CHANNEL INFORMATION
+    ========================= -->
+
+    <section class="channel-header">
+
+
+        <!-- CHANNEL PROFILE -->
+
+        <div class="channel-profile">
+
+            <img
+                src="https://picsum.photos/150/150?random=101"
+                alt="Channel Profile"
+            >
+
+        </div>
+
+
+
+        <!-- CHANNEL DETAILS -->
+
+        <div class="channel-info">
+
+            <h1 id="channelName">
+                Looser Academy
+            </h1>
+
+            <p id="channelHandle">
+                @looseracademy
+            </p>
+
+            <p id="channelSubscribers">
+                120K subscribers
+            </p>
+
+        </div>
+
+
+
+        <!-- SUBSCRIBE -->
+
+        <button
+            id="channelSubscribeButton"
+            class="channel-subscribe-button"
+        >
+            Subscribe
+        </button>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         CHANNEL TABS
+    ========================= -->
+
+    <nav class="channel-tabs">
+
+
+        <button
+            class="channel-tab active"
+            data-tab="videos"
+        >
+            Videos
+        </button>
+
+
+        <button
+            class="channel-tab"
+            data-tab="shorts"
+        >
+            Shorts
+        </button>
+
+
+        <button
+            class="channel-tab"
+            data-tab="about"
+        >
+            About
+        </button>
+
+
+    </nav>
+
+
+
+    <!-- =========================
+         VIDEOS TAB
+    ========================= -->
+
+    <section
+        id="videosTab"
+        class="channel-tab-content"
+    >
+
+
+        <h2>
+            Videos
+        </h2>
+
+
+
+        <div class="channel-video-grid">
+
+
+
+            <!-- VIDEO 1 -->
+
+            <div
+                class="channel-video-card"
+
+                data-title="Learn HTML From Zero"
+
+                data-channel="Looser Academy"
+
+                data-stats="120K views • 2 days ago"
+
+                data-icon="L"
+            >
+
+
+                <div class="channel-video-thumbnail">
+
+
+                    <img
+                        src="https://picsum.photos/500/280?random=110"
+                        alt="Learn HTML From Zero"
+                    >
+
+
+                    <span>
+                        10:25
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+                    Learn HTML From Zero
+                </h3>
+
+
+                <p>
+                    120K views • 2 days ago
+                </p>
+
+
+            </div>
+
+
+
+            <!-- VIDEO 2 -->
+
+            <div
+                class="channel-video-card"
+
+                data-title="JavaScript Beginner Tutorial"
+
+                data-channel="Looser Academy"
+
+                data-stats="85K views • 5 days ago"
+
+                data-icon="L"
+            >
+
+
+                <div class="channel-video-thumbnail">
+
+
+                    <img
+                        src="https://picsum.photos/500/280?random=111"
+                        alt="JavaScript Beginner Tutorial"
+                    >
+
+
+                    <span>
+                        8:40
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+                    JavaScript Beginner Tutorial
+                </h3>
+
+
+                <p>
+                    85K views • 5 days ago
+                </p>
+
+
+            </div>
+
+
+
+            <!-- VIDEO 3 -->
+
+            <div
+                class="channel-video-card"
+
+                data-title="How To Make A Website"
+
+                data-channel="Looser Academy"
+
+                data-stats="200K views • 1 week ago"
+
+                data-icon="L"
+            >
+
+
+                <div class="channel-video-thumbnail">
+
+
+                    <img
+                        src="https://picsum.photos/500/280?random=112"
+                        alt="How To Make A Website"
+                    >
+
+
+                    <span>
+                        15:20
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+                    How To Make A Website
+                </h3>
+
+
+                <p>
+                    200K views • 1 week ago
+                </p>
+
+
+            </div>
+
+
+
+            <!-- VIDEO 4 -->
+
+            <div
+                class="channel-video-card"
+
+                data-title="CSS Complete Tutorial"
+
+                data-channel="Looser Academy"
+
+                data-stats="65K views • 3 days ago"
+
+                data-icon="L"
+            >
+
+
+                <div class="channel-video-thumbnail">
+
+
+                    <img
+                        src="https://picsum.photos/500/280?random=113"
+                        alt="CSS Complete Tutorial"
+                    >
+
+
+                    <span>
+                        6:32
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+                    CSS Complete Tutorial
+                </h3>
+
+
+                <p>
+                    65K views • 3 days ago
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         SHORTS TAB
+    ========================= -->
+
+    <section
+        id="shortsTab"
+        class="channel-tab-content"
+        style="display: none;"
+    >
+
+
+        <h2>
+            Shorts
+        </h2>
+
+
+        <div class="shorts-message">
+
+            <p>
+                No Shorts available yet.
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         ABOUT TAB
+    ========================= -->
+
+    <section
+        id="aboutTab"
+        class="channel-tab-content"
+        style="display: none;"
+    >
+
+
+        <h2>
+            About
+        </h2>
+
+
+
+        <div class="channel-about">
+
+
+            <h3>
+                About this channel
+            </h3>
+
+
+            <p>
+                Welcome to Looser Academy.
+                Here you can find programming,
+                web development and technology
+                related videos.
+            </p>
+
+
+            <p>
+                We upload educational content
+                for students and beginners.
+            </p>
+
+
+            <p>
+                Location: Pakistan
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =========================
+     JAVASCRIPT CONNECTION
+========================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
+```
